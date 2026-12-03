@@ -1,0 +1,8 @@
+{
+  "slug": "env-drift-guard",
+  "name": "Env & Secret Drift Guard CLI",
+  "tagline": "Catch missing env vars, stale .env.example files, and leaked credentials before deploy fails.",
+  "price_usd": 19.0,
+  "verified": true,
+  "wallet_address": "0x55C8eA30A6bd6175A73d74EB5FacD115A758d4a0"
+}

@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "env-drift-guard"
+version = "0.1.0"
+description = "Zero-dependency CLI to detect .env drift, missing/unused variables across Python & JS/TS codebases, and accidental secret leaks in .env.example."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+env-drift-guard = "env_drift_guard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["env_drift_guard*"]
